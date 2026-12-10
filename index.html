@@ -4,397 +4,320 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Currículo docente de Isadora Manuela de S. da Silva — Professora de Língua Portuguesa e Espanhol.">
-  <title>Isadora Manuela de S. da Silva | Currículo Docente</title>
+  <meta name="description" content="Currículo profissional de Isadora Manuela de S. da Silva — Professora de Língua Portuguesa e Espanhol.">
+  <title>Isadora Manuela de S. da Silva | Currículo</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#topo" aria-label="Isadora Manuela de S. da Silva — início">
-        <strong>Isadora Manuela de S. da Silva</strong>
-        <span>Currículo Docente</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu">
-        Menu
-      </button>
-      <nav class="main-nav" id="main-nav" aria-label="Seções do currículo">
-        <ul>
-          <li><a href="#apresentacao">Sobre</a></li>
-          <li><a href="#experiencia">Experiência</a></li>
-          <li><a href="#formacao">Formação</a></li>
-          <li><a href="#cursos">Cursos</a></li>
-          <li><a href="#idiomas">Idiomas</a></li>
-          <li><a href="#skills">Competências</a></li>
-          <li><a href="#dados">Dados</a></li>
-        </ul>
-      </nav>
+  <header class="hero">
+    <div class="hero__content">
+      <p class="hero__label">Currículo Profissional</p>
+      <h1>Isadora Manuela de S. da Silva</h1>
+      <p class="hero__role">Professora de Língua Portuguesa e Espanhol</p>
+    </div>
+    <div class="hero__photo">
+      <img src="foto-perfil-isadora.jpg" alt="Foto de Isadora Manuela de S. da Silva">
+      <p class="hero__tagline">“Mediar o conhecimento com qualidade, desenvolvimento humano e respeito às diferenças.”</p>
     </div>
   </header>
 
-  <main id="conteudo">
-    <section class="hero" id="topo">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="hero-kicker">Currículo profissional</p>
-          <h1>Isadora Manuela<br>de S. da Silva</h1>
-          <p class="hero-role">Professora de Língua Portuguesa e Espanhol</p>
-          <p class="lead">
-            Docência na educação básica, na inclusão e no português como língua adicional —
-            com mediação de qualidade, interculturalidade e respeito às diferenças.
-          </p>
-          <p class="print-address">Rua Carlos Alberto Vanzolini, nº 445 · Vila dos Remédios · São Paulo/SP · (11) 97790-9101 · isadoramanuela.profa@gmail.com</p>
-          <div class="hero-badges" aria-label="Destaques">
-            <span class="badge">São Paulo — SP</span>
-            <span class="badge">Letras · UNIFESP</span>
-            <span class="badge">Espanhol avançado</span>
-            <span class="badge">Português para estrangeiros</span>
-            <span class="badge">Educação inclusiva</span>
+  <nav class="contact-bar" aria-label="Informações de contato">
+    <a href="tel:+5511977909101" class="contact-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+      <span>(11) 97790-9101</span>
+    </a>
+    <a href="mailto:isadoramanuela.profa@gmail.com" class="contact-item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      <span>isadoramanuela.profa@gmail.com</span>
+    </a>
+    <span class="contact-item contact-item--static">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>
+      <span>São Paulo — SP</span>
+    </span>
+  </nav>
+
+  <nav class="section-nav" aria-label="Seções do currículo">
+    <button class="section-nav__toggle" type="button" aria-expanded="false" aria-controls="section-menu">
+      Menu
+      <span class="section-nav__burger" aria-hidden="true"></span>
+    </button>
+    <ul id="section-menu" class="section-nav__list">
+      <li><a href="#apresentacao">Apresentação</a></li>
+      <li><a href="#experiencia">Experiência</a></li>
+      <li><a href="#formacao">Formação</a></li>
+      <li><a href="#cursos">Cursos</a></li>
+      <li><a href="#idiomas">Idiomas</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#dados">Dados</a></li>
+    </ul>
+  </nav>
+
+  <main class="layout">
+    <div class="content">
+      <section id="apresentacao" class="card reveal">
+        <h2>Apresentação</h2>
+        <p>
+          Professora de <strong>Língua Portuguesa</strong> e <strong>Espanhol</strong>, com passagem
+          pela educação básica, pela primeira infância, pelo apoio a estudantes com deficiência
+          e pelo ensino de português como língua adicional. Busco ser mediadora do conhecimento
+          com qualidade, priorizando o desenvolvimento humano e o respeito às diferenças.
+        </p>
+        <p>
+          Trabalho a língua como espaço de cultura, história e vida social: um modo de expressar
+          ideias, sentimentos e experiências e de formar senso crítico sobre desigualdades e
+          direitos humanos. Planejo e executo sequências pedagógicas, itinerários formativos,
+          tutoria e adaptação de materiais, com abordagem comunicativa e intercultural.
+        </p>
+      </section>
+
+      <section id="experiencia" class="card reveal">
+        <h2>Experiência Profissional</h2>
+        <div class="experience-timeline">
+          <article class="experience-item">
+            <div class="experience-marker"></div>
+            <div class="experience-body">
+              <h3>Professora na Educação Básica</h3>
+              <p class="experience-meta">2025 – 2026 · EE PEI Prof. José Maria Rodrigues Leite</p>
+              <p>
+                Organização, planejamento e execução do trabalho institucional de forma
+                colaborativa. Atuação na Parte Diversificada e no Itinerário Formativo,
+                em atividades complementares, no protagonismo juvenil e na tutoria aos estudantes.
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-marker"></div>
+            <div class="experience-body">
+              <h3>Professora de português como língua adicional</h3>
+              <p class="experience-meta">2024 – 2025 · Fala Aí</p>
+              <p>
+                Ensino imersivo de português para estrangeiros, com a finalidade de preparar
+                o estudante para o convívio social no Brasil.
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-marker"></div>
+            <div class="experience-body">
+              <h3>Apoio em sala de aula</h3>
+              <p class="experience-meta">2023 – 2024 · EMEF Prof. José Ferraz de Campos</p>
+              <p>
+                Acompanhamento de estudantes com deficiência e transtornos globais do
+                desenvolvimento, com estímulo à autonomia e à psicomotricidade.
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-marker"></div>
+            <div class="experience-body">
+              <h3>Estagiária — Projeto Férias</h3>
+              <p class="experience-meta">Férias de 2022 e 2023 · Escola Professor Fortunato Antiório</p>
+              <p>
+                Pedagogia na primeira infância: habilidades de crianças e bebês, interações
+                sociais e respostas aos desafios propostos pela escola.
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-marker"></div>
+            <div class="experience-body">
+              <h3>Professora estagiária</h3>
+              <p class="experience-meta">2022 · Escola SESI de Osasco (Piratininga)</p>
+              <p>
+                Sequências pedagógicas no início da docência com crianças, com senso crítico
+                sobre momentos histórico-culturais da sociedade brasileira.
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-marker"></div>
+            <div class="experience-body">
+              <h3>Professora estagiária</h3>
+              <p class="experience-meta">2019 – 2020 · Escola de Educação Básica (EEBAS)</p>
+              <p>
+                Docência com crianças e reflexão sobre o ser docente, com senso crítico e
+                interculturalidade ligados à realidade dos estudantes.
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-marker"></div>
+            <div class="experience-body">
+              <h3>Professora regente — Espanhol para a comunidade</h3>
+              <p class="experience-meta">2019 · Projeto de extensão</p>
+              <p>
+                Abordagem natural: interação comunicativa, exercícios do cotidiano e adaptação
+                de material didático, com interculturalidade entre jovens e adultos.
+              </p>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-marker"></div>
+            <div class="experience-body">
+              <h3>Professora regente — Extensão intensiva</h3>
+              <p class="experience-meta">2019 · Projeto de extensão</p>
+              <p>
+                Ensino de língua estrangeira para a comunidade acadêmica e para a comunidade
+                externa, em oferta do departamento.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="formacao" class="card reveal">
+        <h2>Formação Acadêmica</h2>
+        <div class="education-grid">
+          <div class="education-item">
+            <span class="education-year">Concluído</span>
+            <div>
+              <strong>Letras — Português e Espanhol</strong>
+              <p>Universidade Federal de São Paulo (UNIFESP)</p>
+            </div>
           </div>
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="#contato">Ver contato</a>
-            <a class="btn btn-outline" href="mailto:isadoramanuela.profa@gmail.com">Enviar e-mail</a>
+          <div class="education-item">
+            <span class="education-year">5º período</span>
+            <div>
+              <strong>Letras — Espanhol</strong>
+              <p>Universidade Federal da Paraíba (UFPB), Campus IV</p>
+            </div>
+          </div>
+          <div class="education-item">
+            <span class="education-year">Concluído</span>
+            <div>
+              <strong>Ensino médio</strong>
+              <p>Colégio Integral</p>
+            </div>
           </div>
         </div>
-        <div class="hero-photo">
-          <img src="foto-perfil-isadora.jpg" alt="Foto de Isadora Manuela de S. da Silva" width="900" height="900">
-          <p class="hero-tagline">“Mediar o conhecimento com qualidade, desenvolvimento humano e respeito às diferenças.”</p>
+      </section>
+
+      <section id="cursos" class="card reveal">
+        <h2>Cursos e participação</h2>
+        <div class="education-grid">
+          <div class="education-item">
+            <span class="education-year">CONEDU</span>
+            <div>
+              <strong>Apresentação de trabalho</strong>
+              <p>Congresso Nacional de Educação. “Mas eu não devo obedecer meu marido?” Papéis sexuais em <em>Lisbela e o Prisioneiro</em>.</p>
+            </div>
+          </div>
+          <div class="education-item">
+            <span class="education-year">USP-Escola</span>
+            <div>
+              <strong>Fake news no ensino de Língua Portuguesa</strong>
+              <p>27º Encontro USP-Escola · leitura e argumentação</p>
+            </div>
+          </div>
+          <div class="education-item">
+            <span class="education-year">Oficina</span>
+            <div>
+              <strong>Educação sexual e gravidez na adolescência</strong>
+              <p>27º Encontro USP-Escola · participante</p>
+            </div>
+          </div>
+          <div class="education-item">
+            <span class="education-year">2023</span>
+            <div>
+              <strong>VI Congresso Municipal de Educação</strong>
+              <p>Conectar Saberes · participante</p>
+            </div>
+          </div>
+          <div class="education-item">
+            <span class="education-year">2020</span>
+            <div>
+              <strong>Semana de Letras</strong>
+              <p>Oficina de experiência intercultural venezuelana</p>
+            </div>
+          </div>
+          <div class="education-item">
+            <span class="education-year">2018</span>
+            <div>
+              <strong>Semana de Letras</strong>
+              <p>Participante</p>
+            </div>
+          </div>
+          <div class="education-item">
+            <span class="education-year">Extensão</span>
+            <div>
+              <strong>Habilidades sociais e educação</strong>
+              <p>Implicações na aprendizagem</p>
+            </div>
+          </div>
+          <div class="education-item">
+            <span class="education-year">Minicurso</span>
+            <div>
+              <strong>As regras do discurso social</strong>
+              <p>Formação complementar</p>
+            </div>
+          </div>
+          <div class="education-item">
+            <span class="education-year">Curso</span>
+            <div>
+              <strong>Educação sexual</strong>
+              <p>Formação complementar</p>
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
-
-    <nav class="contact-bar" aria-label="Informações de contato">
-      <a href="tel:+5511977909101" class="contact-item">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
-        <span>(11) 97790-9101</span>
-      </a>
-      <a href="mailto:isadoramanuela.profa@gmail.com" class="contact-item">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
-        <span>isadoramanuela.profa@gmail.com</span>
-      </a>
-      <span class="contact-item contact-item--static">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>
-        <span>Vila dos Remédios — São Paulo/SP</span>
-      </span>
-    </nav>
-
-    <div class="layout">
-      <div class="content">
-        <section id="apresentacao" class="card reveal">
-          <h2>Apresentação</h2>
-          <p>
-            Professora de <strong>Língua Portuguesa</strong> e <strong>Espanhol</strong>, com passagem
-            pela educação básica, pela primeira infância, pelo apoio a estudantes com deficiência
-            e pelo ensino de português como língua adicional. Busco ser mediadora do conhecimento
-            com qualidade, priorizando o desenvolvimento humano e o respeito às diferenças.
-          </p>
-          <p>
-            Trabalho a língua como espaço de cultura, história e vida social: um modo de expressar
-            ideias, sentimentos e experiências e de formar senso crítico sobre desigualdades e
-            direitos humanos. Planejo e executo sequências pedagógicas, itinerários formativos,
-            tutoria e adaptação de materiais, com abordagem comunicativa e intercultural.
-          </p>
-        </section>
-
-        <section id="experiencia" class="card reveal">
-          <h2>Experiência profissional</h2>
-          <div class="experience-timeline">
-            <article class="experience-item">
-              <div class="experience-marker" aria-hidden="true"></div>
-              <div class="experience-body">
-                <h3>Professora</h3>
-                <p class="experience-meta">2025 – 2026 · EE PEI Prof. José Maria Rodrigues Leite</p>
-                <p>
-                  Organização, planejamento e execução do trabalho institucional de forma
-                  colaborativa. Atuação na Parte Diversificada e no Itinerário Formativo,
-                  em atividades complementares, no protagonismo juvenil, no trabalho pedagógico
-                  coletivo e individual e na tutoria aos estudantes.
-                </p>
-              </div>
-            </article>
-
-            <article class="experience-item">
-              <div class="experience-marker" aria-hidden="true"></div>
-              <div class="experience-body">
-                <h3>Professora de português como língua adicional</h3>
-                <p class="experience-meta">2024 – 2025 · Fala Aí</p>
-                <p>
-                  Ensino imersivo de português para estrangeiros, com a finalidade de preparar
-                  o estudante para o convívio social no Brasil.
-                </p>
-              </div>
-            </article>
-
-            <article class="experience-item">
-              <div class="experience-marker" aria-hidden="true"></div>
-              <div class="experience-body">
-                <h3>Apoio em sala de aula</h3>
-                <p class="experience-meta">2023 – 2024 · EMEF Prof. José Ferraz de Campos</p>
-                <p>
-                  Acompanhamento da aprendizagem de estudantes com deficiência e transtornos
-                  globais do desenvolvimento. Estímulo à autonomia e à psicomotricidade de
-                  alunos com especificidades múltiplas.
-                </p>
-              </div>
-            </article>
-
-            <article class="experience-item">
-              <div class="experience-marker" aria-hidden="true"></div>
-              <div class="experience-body">
-                <h3>Estagiária — Projeto Férias</h3>
-                <p class="experience-meta">Férias de 2022 e 2023 · Escola Professor Fortunato Antiório</p>
-                <p>
-                  Pedagogia na primeira infância: desenvolvimento de habilidades de crianças e
-                  bebês, interações sociais e respostas aos desafios propostos pela escola.
-                </p>
-              </div>
-            </article>
-
-            <article class="experience-item">
-              <div class="experience-marker" aria-hidden="true"></div>
-              <div class="experience-body">
-                <h3>Professora estagiária</h3>
-                <p class="experience-meta">2022 · Escola SESI de Osasco (Piratininga)</p>
-                <p>
-                  Sequências pedagógicas no início da docência com crianças, com promoção do
-                  senso crítico sobre momentos histórico-culturais da sociedade brasileira.
-                </p>
-              </div>
-            </article>
-
-            <article class="experience-item">
-              <div class="experience-marker" aria-hidden="true"></div>
-              <div class="experience-body">
-                <h3>Professora estagiária</h3>
-                <p class="experience-meta">2019 – 2020 · Escola de Educação Básica (EEBAS)</p>
-                <p>
-                  Docência com crianças e reflexão sobre o ser docente, com senso crítico e
-                  interculturalidade ligados à realidade dos estudantes.
-                </p>
-              </div>
-            </article>
-
-            <article class="experience-item">
-              <div class="experience-marker" aria-hidden="true"></div>
-              <div class="experience-body">
-                <h3>Professora regente — Espanhol para a comunidade</h3>
-                <p class="experience-meta">2019 · Projeto de extensão</p>
-                <p>
-                  Prática docente pela abordagem natural: interação comunicativa, exercícios do
-                  cotidiano e adaptação de material didático. Estímulo à interculturalidade
-                  com jovens e adultos.
-                </p>
-              </div>
-            </article>
-
-            <article class="experience-item">
-              <div class="experience-marker" aria-hidden="true"></div>
-              <div class="experience-body">
-                <h3>Professora regente — Extensão intensiva</h3>
-                <p class="experience-meta">2019 · Projeto de extensão</p>
-                <p>
-                  Ensino de língua estrangeira para a comunidade acadêmica e para a comunidade
-                  externa, em oferta do departamento.
-                </p>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section id="formacao" class="card reveal">
-          <h2>Formação acadêmica</h2>
-          <div class="education-grid">
-            <article class="education-item">
-              <span class="education-year">Concluído</span>
-              <div>
-                <strong>Letras — Português e Espanhol</strong>
-                <p>Universidade Federal de São Paulo (UNIFESP)</p>
-              </div>
-            </article>
-            <article class="education-item">
-              <span class="education-year">5º período</span>
-              <div>
-                <strong>Letras — Espanhol</strong>
-                <p>Universidade Federal da Paraíba (UFPB), Campus IV · ensino superior incompleto</p>
-              </div>
-            </article>
-            <article class="education-item">
-              <span class="education-year">Concluído</span>
-              <div>
-                <strong>Ensino médio</strong>
-                <p>Colégio Integral</p>
-              </div>
-            </article>
-          </div>
-        </section>
-
-      </div>
-
-      <aside class="sidebar">
-        <section id="skills" class="card chart-card reveal">
-          <h2>Competências</h2>
-          <p class="chart-subtitle">Leitura da prática docente, em escala de 1 a 5</p>
-          <div class="chart-wrapper">
-            <canvas id="skillsChart" aria-label="Gráfico de competências docentes"></canvas>
-          </div>
-          <ul class="skills-legend" id="skillsLegend"></ul>
-        </section>
-
-        <section id="destaques" class="card reveal">
-          <h2>Destaques</h2>
-          <div class="badge-grid">
-            <span class="badge">Língua Portuguesa</span>
-            <span class="badge">Espanhol avançado</span>
-            <span class="badge">Português para estrangeiros</span>
-            <span class="badge">Educação inclusiva</span>
-            <span class="badge">Interculturalidade</span>
-            <span class="badge">Itinerário formativo</span>
-            <span class="badge">Protagonismo juvenil</span>
-            <span class="badge">Primeira infância</span>
-            <span class="badge">Tutoria</span>
-            <span class="badge">UNIFESP</span>
-          </div>
-        </section>
-
-        <section id="idiomas" class="card reveal">
-          <h2>Idiomas</h2>
-          <div class="lang-block">
-            <h3>Espanhol</h3>
-            <ul class="lang-levels">
-              <li><span>Leitura</span><strong>Avançado</strong></li>
-              <li><span>Fala</span><strong>Avançado</strong></li>
-              <li><span>Escrita</span><strong>Avançado</strong></li>
-            </ul>
-          </div>
-          <div class="lang-block">
-            <h3>Inglês</h3>
-            <ul class="lang-levels">
-              <li><span>Leitura</span><strong>Intermediário</strong></li>
-              <li><span>Fala</span><strong>Básico</strong></li>
-              <li><span>Escrita</span><strong>Básico</strong></li>
-            </ul>
-          </div>
-        </section>
-
-        <section id="cursos" class="card reveal">
-          <h2>Cursos e participação</h2>
-          <div class="education-grid">
-            <article class="education-item">
-              <span class="education-year">CONEDU</span>
-              <div>
-                <strong>Apresentação de trabalho</strong>
-                <p>Congresso Nacional de Educação. “Mas eu não devo obedecer meu marido?” Papéis sexuais em <em>Lisbela e o Prisioneiro</em>.</p>
-              </div>
-            </article>
-            <article class="education-item">
-              <span class="education-year">USP-Escola</span>
-              <div>
-                <strong>Fake news no ensino de Língua Portuguesa</strong>
-                <p>27º Encontro USP-Escola · leitura e argumentação · cursista</p>
-              </div>
-            </article>
-            <article class="education-item">
-              <span class="education-year">Oficina</span>
-              <div>
-                <strong>Educação sexual e gravidez na adolescência</strong>
-                <p>27º Encontro USP-Escola · participante</p>
-              </div>
-            </article>
-            <article class="education-item">
-              <span class="education-year">2023</span>
-              <div>
-                <strong>VI Congresso Municipal de Educação</strong>
-                <p>Conectar Saberes · participante</p>
-              </div>
-            </article>
-            <article class="education-item">
-              <span class="education-year">2020</span>
-              <div>
-                <strong>Semana de Letras</strong>
-                <p>Oficina de experiência intercultural venezuelana</p>
-              </div>
-            </article>
-            <article class="education-item">
-              <span class="education-year">2018</span>
-              <div>
-                <strong>Semana de Letras</strong>
-                <p>Participante</p>
-              </div>
-            </article>
-            <article class="education-item">
-              <span class="education-year">Extensão</span>
-              <div>
-                <strong>Habilidades sociais e educação</strong>
-                <p>Implicações na aprendizagem</p>
-              </div>
-            </article>
-            <article class="education-item">
-              <span class="education-year">Minicurso</span>
-              <div>
-                <strong>As regras do discurso social</strong>
-                <p>Formação complementar</p>
-              </div>
-            </article>
-            <article class="education-item">
-              <span class="education-year">Curso</span>
-              <div>
-                <strong>Educação sexual</strong>
-                <p>Formação complementar</p>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section id="dados" class="card reveal">
-          <h2>Dados pessoais</h2>
-          <ul class="styled-list">
-            <li><strong>Idade:</strong> 26 anos</li>
-            <li><strong>Estado civil:</strong> Solteira</li>
-            <li><strong>Nacionalidade:</strong> Brasileira</li>
-            <li><strong>Cidade:</strong> São Paulo — SP</li>
-            <li><strong>Bairro:</strong> Vila dos Remédios</li>
-          </ul>
-        </section>
-
-        <section id="contato" class="card reveal">
-          <h2>Contato</h2>
-          <ul class="contact-list">
-            <li>
-              <span>Telefone</span>
-              <a href="tel:+5511977909101">(11) 97790-9101</a>
-            </li>
-            <li>
-              <span>E-mail</span>
-              <a href="mailto:isadoramanuela.profa@gmail.com">isadoramanuela.profa@gmail.com</a>
-            </li>
-            <li>
-              <span>Endereço</span>
-              <strong>Rua Carlos Alberto Vanzolini, nº 445, Vila dos Remédios, São Paulo/SP</strong>
-            </li>
-          </ul>
-        </section>
-      </aside>
+      </section>
     </div>
+
+    <aside class="sidebar">
+      <section id="skills" class="card chart-card reveal">
+        <h2>Minhas Skills</h2>
+        <p class="chart-subtitle">Competências em escala de 1 a 5</p>
+        <div class="chart-wrapper">
+          <canvas id="skillsChart" aria-label="Gráfico de competências"></canvas>
+        </div>
+        <ul class="skills-legend" id="skillsLegend"></ul>
+      </section>
+
+      <section class="card highlight-card reveal">
+        <h3>Destaques</h3>
+        <div class="badge-grid">
+          <span class="badge">Língua Portuguesa</span>
+          <span class="badge">Espanhol avançado</span>
+          <span class="badge">Português para estrangeiros</span>
+          <span class="badge">Educação inclusiva</span>
+          <span class="badge">Interculturalidade</span>
+          <span class="badge">Itinerário formativo</span>
+          <span class="badge">Protagonismo juvenil</span>
+          <span class="badge">Primeira infância</span>
+          <span class="badge">Tutoria</span>
+          <span class="badge">UNIFESP</span>
+        </div>
+      </section>
+
+      <section id="idiomas" class="card reveal">
+        <h2>Idiomas</h2>
+        <ul class="styled-list">
+          <li><strong>Espanhol:</strong> leitura, fala e escrita avançadas</li>
+          <li><strong>Inglês:</strong> leitura intermediária; fala e escrita básicas</li>
+        </ul>
+      </section>
+
+      <section id="dados" class="card reveal">
+        <h2>Dados Pessoais</h2>
+        <ul class="styled-list">
+          <li><strong>Idade:</strong> 26 anos</li>
+          <li><strong>Estado civil:</strong> Solteira</li>
+          <li><strong>Nacionalidade:</strong> Brasileira</li>
+          <li><strong>Cidade:</strong> São Paulo — SP</li>
+          <li><strong>Bairro:</strong> Vila dos Remédios</li>
+          <li><strong>Endereço:</strong> Rua Carlos Alberto Vanzolini, nº 445</li>
+        </ul>
+      </section>
+    </aside>
   </main>
 
   <footer class="footer">
-    <p><strong>Isadora Manuela de S. da Silva</strong> — Currículo Docente</p>
-    <p>Professora de Língua Portuguesa e Espanhol · São Paulo — SP</p>
-    <p class="footer-note">
-      Declaro verdadeiros todos os dados e informações do presente currículo,
-      pelo qual assumo total responsabilidade.
-    </p>
-    <p>© <span id="year">2026</span> Isadora Manuela de S. da Silva</p>
+    <p>© 2026 Isadora Manuela de S. da Silva — Currículo de docência</p>
   </footer>
 
-  <button class="back-to-top" type="button" aria-label="Voltar ao topo">↑</button>
-
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
